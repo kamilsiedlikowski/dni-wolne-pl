@@ -1,10 +1,54 @@
 {
   "name": "dni-wolne-pl",
-  "version": "1.0.0",
-  "description": "Polskie dni ustawowo wolne od pracy 2025–2030 jako pliki ICS (Google/Apple/Outlook) i JSON. Bez zależności.",
+  "version": "1.1.0",
+  "description": "Polskie dni ustawowo wolne od pracy (z Wigilią od 2025 r.): isHoliday, isWorkingDay, workingDays, addWorkingDays oraz pliki ICS i JSON 2025–2030. Bez zależności.",
   "type": "module",
   "license": "MIT",
-  "homepage": "https://kamilsiedlikowski.pl/sprawdz/dni-wolne-2027/",
-  "scripts": { "build": "node generate.mjs", "test": "node --test test/*.test.mjs" },
-  "engines": { "node": ">=18" }
+  "homepage": "https://kamilsiedlikowski.pl/kalendarz/",
+  "scripts": {
+    "build": "node generate.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "index.mjs",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.mjs"
+    },
+    "./json/*": "./json/*",
+    "./ics/*": "./ics/*"
+  },
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "generate.mjs",
+    "json",
+    "ics",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "polska",
+    "poland",
+    "holidays",
+    "swieta",
+    "dni-wolne",
+    "dni-robocze",
+    "working-days",
+    "ical",
+    "ics",
+    "kalendarz"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kamilsiedlikowski/dni-wolne-pl.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kamilsiedlikowski/dni-wolne-pl/issues"
+  },
+  "author": "SYGNAŁ – Kamil Siedlikowski (https://kamilsiedlikowski.pl/)"
 }

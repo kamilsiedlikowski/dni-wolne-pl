@@ -16,6 +16,28 @@ Gotowe pliki z polskimi dniami ustawowo wolnymi od pracy. Kalendarz importujesz 
 | 2030 | [dni-wolne-2030.ics](ics/dni-wolne-2030.ics) | [dni-wolne-2030.json](json/dni-wolne-2030.json) |
 | 2025–2030 | [dni-wolne-pl-wszystkie.ics](ics/dni-wolne-pl-wszystkie.ics) | – |
 
+## Biblioteka JavaScript (npm)
+
+```bash
+npm install github:kamilsiedlikowski/dni-wolne-pl
+```
+
+```js
+import { isHoliday, isWorkingDay, workingDays, addWorkingDays, holidays } from 'dni-wolne-pl';
+
+isHoliday('2026-12-24');                 // true (Wigilia, od 2025 r.)
+isWorkingDay('2027-01-06');              // false (Trzech Króli)
+workingDays('2027-01-01', '2027-01-31'); // 19
+addWorkingDays('2026-12-23', 1);         // '2026-12-28'
+holidays(2027);                          // [{ date: '2027-01-01', name: 'Nowy Rok', weekday: 'piątek' }, ...]
+```
+
+Biblioteka liczy daty ruchome sama, więc działa dla każdego roku, nie tylko 2025–2030. Nie uwzględnia dni wolnych ustalanych przez pracodawcę ani dnia oddawanego za święto w sobotę. Wersja dla Pythona (folder `python/`):
+
+```bash
+pip install "git+https://github.com/kamilsiedlikowski/dni-wolne-pl#subdirectory=python"
+```
+
 ## Jak dodać kalendarz do telefonu
 
 - **Google Calendar (komputer):** Ustawienia → Importuj i eksportuj → wybierz pobrany plik `.ics`. Kalendarz możesz też zasubskrybować: „Dodaj kalendarz” → „Z adresu URL” i wklej adres pliku w wersji *raw*.
@@ -54,8 +76,3 @@ MIT. Dane o świętach pochodzą z ustawy i nie podlegają prawu autorskiemu. Au
 ---
 
 **EN:** Polish public holidays 2025–2030 as ICS calendars and JSON (including Christmas Eve, a public holiday since 2025). Generator with tests, MIT licence. More: [kamilsiedlikowski.pl](https://kamilsiedlikowski.pl/sprawdz/dni-wolne-2027/).
-
-
-## Powiązane dane
-
-Wymiar czasu pracy 2027 (CSV), kwoty 1,5% podatku dla OPP i nowe firmy w KRS 2026 (CSV, CC BY 4.0) są w repozytorium [sygnal-dane](https://github.com/kamilsiedlikowski/sygnal-dane). Wszystkie zbiory: [kamilsiedlikowski.pl/dane/](https://kamilsiedlikowski.pl/dane/).
