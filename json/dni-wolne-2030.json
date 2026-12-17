@@ -1,0 +1,72 @@
+[
+  {
+    "date": "2030-01-01",
+    "name": "Nowy Rok",
+    "weekday": "wtorek"
+  },
+  {
+    "date": "2030-01-06",
+    "name": "Święto Trzech Króli",
+    "weekday": "niedziela"
+  },
+  {
+    "date": "2030-04-21",
+    "name": "Wielkanoc",
+    "weekday": "niedziela"
+  },
+  {
+    "date": "2030-04-22",
+    "name": "Poniedziałek Wielkanocny",
+    "weekday": "poniedziałek"
+  },
+  {
+    "date": "2030-05-01",
+    "name": "Święto Państwowe (1 Maja)",
+    "weekday": "środa"
+  },
+  {
+    "date": "2030-05-03",
+    "name": "Święto Narodowe Trzeciego Maja",
+    "weekday": "piątek"
+  },
+  {
+    "date": "2030-06-09",
+    "name": "Zielone Świątki (Zesłanie Ducha Świętego)",
+    "weekday": "niedziela"
+  },
+  {
+    "date": "2030-06-20",
+    "name": "Boże Ciało",
+    "weekday": "czwartek"
+  },
+  {
+    "date": "2030-08-15",
+    "name": "Wniebowzięcie Najświętszej Maryi Panny",
+    "weekday": "czwartek"
+  },
+  {
+    "date": "2030-11-01",
+    "name": "Wszystkich Świętych",
+    "weekday": "piątek"
+  },
+  {
+    "date": "2030-11-11",
+    "name": "Narodowe Święto Niepodległości",
+    "weekday": "poniedziałek"
+  },
+  {
+    "date": "2030-12-24",
+    "name": "Wigilia Bożego Narodzenia",
+    "weekday": "wtorek"
+  },
+  {
+    "date": "2030-12-25",
+    "name": "Boże Narodzenie (pierwszy dzień)",
+    "weekday": "środa"
+  },
+  {
+    "date": "2030-12-26",
+    "name": "Boże Narodzenie (drugi dzień)",
+    "weekday": "czwartek"
+  }
+]
