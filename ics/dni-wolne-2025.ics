@@ -1,0 +1,148 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SYGNAL//dni-wolne-pl//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dni wolne od pracy 2025 (Polska)
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+UID:20250101-dni-wolne-pl@kamilsiedlikowski.pl
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20250101
+DTEND;VALUE=DATE:20250102
+SUMMARY:Nowy Rok
+TRANSP:TRANSPARENT
+DESCRIPTION:Dzień ustawowo wolny od pracy w Polsce. Kalendarz i długie we
+ ekendy: https://kamilsiedlikowski.pl/kalendarz/
+END:VEVENT
+BEGIN:VEVENT
+UID:20250106-dni-wolne-pl@kamilsiedlikowski.pl
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20250106
+DTEND;VALUE=DATE:20250107
+SUMMARY:Święto Trzech Króli
+TRANSP:TRANSPARENT
+DESCRIPTION:Dzień ustawowo wolny od pracy w Polsce. Kalendarz i długie we
+ ekendy: https://kamilsiedlikowski.pl/kalendarz/
+END:VEVENT
+BEGIN:VEVENT
+UID:20250420-dni-wolne-pl@kamilsiedlikowski.pl
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20250420
+DTEND;VALUE=DATE:20250421
+SUMMARY:Wielkanoc
+TRANSP:TRANSPARENT
+DESCRIPTION:Dzień ustawowo wolny od pracy w Polsce. Kalendarz i długie we
+ ekendy: https://kamilsiedlikowski.pl/kalendarz/
+END:VEVENT
+BEGIN:VEVENT
+UID:20250421-dni-wolne-pl@kamilsiedlikowski.pl
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20250421
+DTEND;VALUE=DATE:20250422
+SUMMARY:Poniedziałek Wielkanocny
+TRANSP:TRANSPARENT
+DESCRIPTION:Dzień ustawowo wolny od pracy w Polsce. Kalendarz i długie we
+ ekendy: https://kamilsiedlikowski.pl/kalendarz/
+END:VEVENT
+BEGIN:VEVENT
+UID:20250501-dni-wolne-pl@kamilsiedlikowski.pl
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20250501
+DTEND;VALUE=DATE:20250502
+SUMMARY:Święto Państwowe (1 Maja)
+TRANSP:TRANSPARENT
+DESCRIPTION:Dzień ustawowo wolny od pracy w Polsce. Kalendarz i długie we
+ ekendy: https://kamilsiedlikowski.pl/kalendarz/
+END:VEVENT
+BEGIN:VEVENT
+UID:20250503-dni-wolne-pl@kamilsiedlikowski.pl
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20250503
+DTEND;VALUE=DATE:20250504
+SUMMARY:Święto Narodowe Trzeciego Maja
+TRANSP:TRANSPARENT
+DESCRIPTION:Dzień ustawowo wolny od pracy w Polsce. Kalendarz i długie we
+ ekendy: https://kamilsiedlikowski.pl/kalendarz/
+END:VEVENT
+BEGIN:VEVENT
+UID:20250608-dni-wolne-pl@kamilsiedlikowski.pl
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20250608
+DTEND;VALUE=DATE:20250609
+SUMMARY:Zielone Świątki (Zesłanie Ducha Świętego)
+TRANSP:TRANSPARENT
+DESCRIPTION:Dzień ustawowo wolny od pracy w Polsce. Kalendarz i długie we
+ ekendy: https://kamilsiedlikowski.pl/kalendarz/
+END:VEVENT
+BEGIN:VEVENT
+UID:20250619-dni-wolne-pl@kamilsiedlikowski.pl
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20250619
+DTEND;VALUE=DATE:20250620
+SUMMARY:Boże Ciało
+TRANSP:TRANSPARENT
+DESCRIPTION:Dzień ustawowo wolny od pracy w Polsce. Kalendarz i długie we
+ ekendy: https://kamilsiedlikowski.pl/kalendarz/
+END:VEVENT
+BEGIN:VEVENT
+UID:20250815-dni-wolne-pl@kamilsiedlikowski.pl
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20250815
+DTEND;VALUE=DATE:20250816
+SUMMARY:Wniebowzięcie Najświętszej Maryi Panny
+TRANSP:TRANSPARENT
+DESCRIPTION:Dzień ustawowo wolny od pracy w Polsce. Kalendarz i długie we
+ ekendy: https://kamilsiedlikowski.pl/kalendarz/
+END:VEVENT
+BEGIN:VEVENT
+UID:20251101-dni-wolne-pl@kamilsiedlikowski.pl
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20251101
+DTEND;VALUE=DATE:20251102
+SUMMARY:Wszystkich Świętych
+TRANSP:TRANSPARENT
+DESCRIPTION:Dzień ustawowo wolny od pracy w Polsce. Kalendarz i długie we
+ ekendy: https://kamilsiedlikowski.pl/kalendarz/
+END:VEVENT
+BEGIN:VEVENT
+UID:20251111-dni-wolne-pl@kamilsiedlikowski.pl
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20251111
+DTEND;VALUE=DATE:20251112
+SUMMARY:Narodowe Święto Niepodległości
+TRANSP:TRANSPARENT
+DESCRIPTION:Dzień ustawowo wolny od pracy w Polsce. Kalendarz i długie we
+ ekendy: https://kamilsiedlikowski.pl/kalendarz/
+END:VEVENT
+BEGIN:VEVENT
+UID:20251224-dni-wolne-pl@kamilsiedlikowski.pl
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20251224
+DTEND;VALUE=DATE:20251225
+SUMMARY:Wigilia Bożego Narodzenia
+TRANSP:TRANSPARENT
+DESCRIPTION:Dzień ustawowo wolny od pracy w Polsce. Kalendarz i długie we
+ ekendy: https://kamilsiedlikowski.pl/kalendarz/
+END:VEVENT
+BEGIN:VEVENT
+UID:20251225-dni-wolne-pl@kamilsiedlikowski.pl
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20251225
+DTEND;VALUE=DATE:20251226
+SUMMARY:Boże Narodzenie (pierwszy dzień)
+TRANSP:TRANSPARENT
+DESCRIPTION:Dzień ustawowo wolny od pracy w Polsce. Kalendarz i długie we
+ ekendy: https://kamilsiedlikowski.pl/kalendarz/
+END:VEVENT
+BEGIN:VEVENT
+UID:20251226-dni-wolne-pl@kamilsiedlikowski.pl
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20251226
+DTEND;VALUE=DATE:20251227
+SUMMARY:Boże Narodzenie (drugi dzień)
+TRANSP:TRANSPARENT
+DESCRIPTION:Dzień ustawowo wolny od pracy w Polsce. Kalendarz i długie we
+ ekendy: https://kamilsiedlikowski.pl/kalendarz/
+END:VEVENT
+END:VCALENDAR
