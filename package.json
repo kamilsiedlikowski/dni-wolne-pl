@@ -1,0 +1,10 @@
+{
+  "name": "dni-wolne-pl",
+  "version": "1.0.0",
+  "description": "Polskie dni ustawowo wolne od pracy 2025–2030 jako pliki ICS (Google/Apple/Outlook) i JSON. Bez zależności.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://kamilsiedlikowski.pl/sprawdz/dni-wolne-2027/",
+  "scripts": { "build": "node generate.mjs", "test": "node --test test/*.test.mjs" },
+  "engines": { "node": ">=18" }
+}
