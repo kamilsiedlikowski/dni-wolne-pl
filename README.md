@@ -54,3 +54,8 @@ MIT. Dane o świętach pochodzą z ustawy i nie podlegają prawu autorskiemu. Au
 ---
 
 **EN:** Polish public holidays 2025–2030 as ICS calendars and JSON (including Christmas Eve, a public holiday since 2025). Generator with tests, MIT licence. More: [kamilsiedlikowski.pl](https://kamilsiedlikowski.pl/sprawdz/dni-wolne-2027/).
+
+
+## Powiązane dane
+
+Wymiar czasu pracy 2027 (CSV), kwoty 1,5% podatku dla OPP i nowe firmy w KRS 2026 (CSV, CC BY 4.0) są w repozytorium [sygnal-dane](https://github.com/kamilsiedlikowski/sygnal-dane). Wszystkie zbiory: [kamilsiedlikowski.pl/dane/](https://kamilsiedlikowski.pl/dane/).
