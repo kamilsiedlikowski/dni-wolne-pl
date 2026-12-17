@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dni-wolne-pl"
+version = "1.1.0"
+description = "Polskie dni ustawowo wolne od pracy (z Wigilią od 2025 r.): is_holiday, is_working_day, working_days, add_working_days. Bez zależności."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "SYGNAŁ – Kamil Siedlikowski" }]
+keywords = ["polska", "poland", "holidays", "swieta", "dni-wolne", "dni-robocze", "working-days"]
+classifiers = ["Programming Language :: Python :: 3", "Natural Language :: Polish", "Topic :: Office/Business :: Scheduling"]
+
+[project.urls]
+Homepage = "https://kamilsiedlikowski.pl/kalendarz/"
+Source = "https://github.com/kamilsiedlikowski/dni-wolne-pl"
+"Długie weekendy 2027" = "https://kamilsiedlikowski.pl/sprawdz/dni-wolne-2027/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
