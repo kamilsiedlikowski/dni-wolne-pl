@@ -1,6 +1,6 @@
 {
   "name": "dni-wolne-pl",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Polskie dni ustawowo wolne od pracy (z Wigilią od 2025 r.): isHoliday, isWorkingDay, workingDays, addWorkingDays oraz pliki ICS i JSON 2025–2030. Bez zależności.",
   "type": "module",
   "license": "MIT",

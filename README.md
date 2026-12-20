@@ -19,7 +19,7 @@ Gotowe pliki z polskimi dniami ustawowo wolnymi od pracy. Kalendarz importujesz 
 ## Biblioteka JavaScript (npm)
 
 ```bash
-npm install github:kamilsiedlikowski/dni-wolne-pl
+npm install dni-wolne-pl
 ```
 
 ```js
